@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content ="width=device-width", initial-scale="1.0">
+        <title>Q3 Drill 2</title>
+    <style>
+
+        body {
+        background-image: url(data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wCEAAkGBw8PDw0PEA0NDQ8NDQ0NDQ0NDQ8NDhANFREWFhUSFRUYHSggGBolGxUVITEhJSkrLi4uFx8zODMsNygtLisBCgoKBQUFDgUFDisZExkrKysrKysrKysrKysrKysrKysrKysrKysrKysrKysrKysrKysrKysrKysrKysrKysrK//AABEIAKgBLAMBIgACEQEDEQH/xAAZAAEAAwEBAAAAAAAAAAAAAAAAAQIDBAf/xAAjEAEBAQACAgMAAgMBAAAAAAAAAQIDESGxMUFxEoFRYZEE/8QAFAEBAAAAAAAAAAAAAAAAAAAAAP/EABQRAQAAAAAAAAAAAAAAAAAAAAD/2gAMAwEAAhEDEQA/APcUaiQFJV4jUVlBcQkCqfC4CJUqfC0oJAAABAlAAAAAAAAAB6EWgdpkJEgAAAAKpSAAAAAAAixICkq0U1tbNBYACxT4Tvck9RlnXYNolWLAAACEgISgAAAAAEUE0kJEgAAAAIQsAAAAAAAAA5+bm+p/dOfm+p/dZYwDTjjfKmMtICVOTkmZ3f6n+Tk5Jmd/8jkver3QT3dXutsRGMtcwFokAAAAAAAQJQABQKSIzVgAAAAFSrAAAAAAAAAOfn5vqf3Uc/N9T+6zxgDGHRjJjLSQCRXk5JmeocvJMz1HJ51e6Be9XutsYMZa5gEi0iQAAAAAAAAEAkBFSigy2tx8nf6ajDWevMB1jPi5O/1oAACmmc5OvxrYy3kG0qXLx7/j+enTKCQAAAAAcWMN8ZTnLSQCRXl5Jmep/k5eSZnqOTzq90Dzq91tjBjDWQDMXAAAAAAAAAAAAAAAEWM9ZaosBy6z15jfi5e/1GssdZ68wHWM+Ll78fbQBWxYBz7wrx7/AI/np0WMt4BtKly8e/4/np0ygkAAAESK8vJMz1Dl5Jmeo5POr3QPOr3W2MGMNZAJFwAAAAAAAAAAAAAAAAAABFjPcaVWwHNrN78eOvt0cXL3+o1ljrPXwDrGfFy9+L8tAFbFgGG8Kce/4/np0WMd4BvL2ly8e7n8dMvYJABw+dXutsYMYa5gGYuAAAAAAAAAISIBIAAAAAAAAKgLACLGestUWA5dZ68xtxcvfj79m4w1j7/4DsGfFy9+PtoArYsAw3hTj3c/josZbwDaXtLlxv8Aj+OmXsFZFwAAAAAAAABCQAQACUAJAAAAEVACwAAAItLSQEfxV1loiwHLrP3G3Fy9+L8+zWWOs/4B1jLh5e/F+fbUBWxYBhvLKdz4tjqsZ3ANgAAAAAAAAQCUAAACUAAlACQRQEs7rpfN7BIAAIoIizLaePk78ffsGgAIsU1loiwHLvP224eXvxfn2nWWG89A6xlw8vfi/PtqAjpIAAAAAAACAAAAAAAAAAACh8fgKbjGaub7josZ7yDTOpZ3FnJLc33HVnUs7gJKAKajDeXTYprII4uXvxfn21cm8tuHl78X59g1ABFimstEWA5d5+23Fy9+L8+06yw1kHWMuHl78X59tQAAAAAAAAQAAAAAAAAAB/oAD4/EWADPeWWbc3uf3AB041LO4sACLABTWWG8gDbh5e/F+fbUAAARYprKAGO8tM/+j/Pz/oAf/9k=);
+        background-size: cover;
+        background-position: center;
+        background-attachment: fixed;
+
+    }
+    </style>
+</head>
+<body>
+
+    <h1 style="color: rgb(41, 71, 83); font-size: 35px; font-family: 'Times New Roman', Times, serif; text-align: center;">Triangle Area Calculator</h1>
+    <h2 style="color: rgb(58, 142, 175); font-size: 35px; font-family: 'Times New Roman', Times, serif; text-align: center;">A = 1/2 × Base × Height</h2>
+    <form style="text-align: center;">
+        <input type="number" id="base" placeholder="Base" style="text-align: center;"><br>
+        <input type="number" id="height" placeholder="Height" style="text-align: center;"><br>
+        <input type="button" onclick="compute_area()" value="Compute">
+
+    </form>
+    <div id="output" style="color: rgb(58, 142, 175); font-size: 35px; font-family: 'Times New Roman', Times, serif; text-align: center;"></div>
+    <script src="main.js"></script>
+    </body>
+</html>
